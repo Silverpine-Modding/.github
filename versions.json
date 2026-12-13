@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-13T04:35:42.6213821\u002B00:00",
+  "generatedAt": "2026-12-13T04:46:16.9716254\u002B00:00",
   "mods": [
     {
       "repository": "Silverpine-Modding/Silverpine-Saelac-AcaciaCustomContentPatcher",
@@ -925,6 +925,42 @@
           "assembly": "DialogueFactFocus",
           "kind": "plugin",
           "dependencies": []
+        }
+      ]
+    },
+    {
+      "repository": "Silverpine-Modding/Silverpine-Saelac-DialogueReplyRetry",
+      "name": "Dialogue Reply Retry",
+      "description": "Recover interrupted Silverpine NPC dialogue and group speaker selection without replaying player input.",
+      "repositoryUrl": "https://github.com/Silverpine-Modding/Silverpine-Saelac-DialogueReplyRetry",
+      "status": "active",
+      "kind": "mod",
+      "notes": null,
+      "replacementRepository": null,
+      "replacementMinimumVersion": null,
+      "releaseTag": "v1.1.1",
+      "releaseUrl": "https://github.com/Silverpine-Modding/Silverpine-Saelac-DialogueReplyRetry/releases/tag/v1.1.1",
+      "publishedAt": "2026-12-13T04:44:37Z",
+      "version": "1.1.1",
+      "components": [
+        {
+          "id": "Saelac.Silverpine.DialogueReplyRetry",
+          "name": "Dialogue Reply Retry",
+          "version": "1.1.1",
+          "assembly": "DialogueReplyRetry",
+          "kind": "plugin",
+          "dependencies": [
+            {
+              "id": "com.silverpine.novelai-endpoint",
+              "minimumVersion": null,
+              "optional": true
+            },
+            {
+              "id": "Saelac.Silverpine.ModdingTools",
+              "minimumVersion": "1.13.1",
+              "optional": false
+            }
+          ]
         }
       ]
     },

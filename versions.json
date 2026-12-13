@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-13T03:34:21.6976740\u002B00:00",
+  "generatedAt": "2026-12-13T03:36:26.9196201\u002B00:00",
   "mods": [
     {
       "repository": "Silverpine-Modding/Silverpine-Saelac-AcaciaCustomContentPatcher",
@@ -401,15 +401,15 @@
       "notes": null,
       "replacementRepository": null,
       "replacementMinimumVersion": null,
-      "releaseTag": "v0.2.10",
-      "releaseUrl": "https://github.com/Silverpine-Modding/Silverpine-Saelac-CompanionParty/releases/tag/v0.2.10",
-      "publishedAt": "2026-11-26T04:31:35Z",
-      "version": "0.2.10",
+      "releaseTag": "v0.2.14",
+      "releaseUrl": "https://github.com/Silverpine-Modding/Silverpine-Saelac-CompanionParty/releases/tag/v0.2.14",
+      "publishedAt": "2026-12-13T03:34:44Z",
+      "version": "0.2.14",
       "components": [
         {
           "id": "silverpine.companionparty",
           "name": "Companion Party",
-          "version": "0.2.10",
+          "version": "0.2.14",
           "assembly": "CompanionParty",
           "kind": "plugin",
           "dependencies": [
@@ -1206,15 +1206,15 @@
       "notes": null,
       "replacementRepository": null,
       "replacementMinimumVersion": null,
-      "releaseTag": "v1.13.1",
-      "releaseUrl": "https://github.com/Silverpine-Modding/Silverpine-Saelac-Modding-Tools/releases/tag/v1.13.1",
-      "publishedAt": "2026-11-02T23:17:41Z",
-      "version": "1.13.1",
+      "releaseTag": "v1.15.0",
+      "releaseUrl": "https://github.com/Silverpine-Modding/Silverpine-Saelac-Modding-Tools/releases/tag/v1.15.0",
+      "publishedAt": "2026-12-13T03:34:48Z",
+      "version": "1.15.0",
       "components": [
         {
           "id": "Saelac.Silverpine.ModdingTools",
           "name": "Modding Tools Menu",
-          "version": "1.13.1",
+          "version": "1.15.0",
           "assembly": "ModdingTools",
           "kind": "plugin",
           "dependencies": []
@@ -1222,13 +1222,13 @@
         {
           "id": "renegadex.silverpine.moddingtools",
           "name": "Modding Tools Legacy GUID Compatibility",
-          "version": "1.13.1",
+          "version": "1.15.0",
           "assembly": "ModdingTools",
           "kind": "plugin",
           "dependencies": [
             {
               "id": "Saelac.Silverpine.ModdingTools",
-              "minimumVersion": "1.13.1",
+              "minimumVersion": "1.15.0",
               "optional": false
             }
           ]
@@ -1734,6 +1734,67 @@
             },
             {
               "id": "renegadex.silverpine.additionalequipmentslots",
+              "minimumVersion": null,
+              "optional": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "repository": "Silverpine-Modding/Silverpine-Saelac-RpgCombat",
+      "name": "Silverpine RPG Combat",
+      "description": "Classic side-view, turn-based combat for Silverpine with profession skills, companion parties, and level-scaled enemies.",
+      "repositoryUrl": "https://github.com/Silverpine-Modding/Silverpine-Saelac-RpgCombat",
+      "status": "active",
+      "kind": "mod",
+      "notes": null,
+      "replacementRepository": null,
+      "replacementMinimumVersion": null,
+      "releaseTag": "v0.3.0",
+      "releaseUrl": "https://github.com/Silverpine-Modding/Silverpine-Saelac-RpgCombat/releases/tag/v0.3.0",
+      "publishedAt": "2026-12-13T03:35:08Z",
+      "version": "0.3.0",
+      "components": [
+        {
+          "id": "silverpine.rpgcombat",
+          "name": "Silverpine RPG Combat",
+          "version": "0.3.0",
+          "assembly": "SilverpineRpgCombat",
+          "kind": "plugin",
+          "dependencies": [
+            {
+              "id": "Saelac.Silverpine.ModdingTools",
+              "minimumVersion": "1.13.0",
+              "optional": false
+            },
+            {
+              "id": "renegadex.silverpine.customitemloader",
+              "minimumVersion": null,
+              "optional": true
+            },
+            {
+              "id": "renegadex.silverpine.attributeexpansion",
+              "minimumVersion": null,
+              "optional": true
+            },
+            {
+              "id": "silverpine.companionparty",
+              "minimumVersion": null,
+              "optional": true
+            },
+            {
+              "id": "Saelac.Silverpine.MonsterDialogue",
+              "minimumVersion": null,
+              "optional": true
+            },
+            {
+              "id": "com.chris.arcanewands",
+              "minimumVersion": null,
+              "optional": true
+            },
+            {
+              "id": "renegadex.silverpine.customenemyloader",
               "minimumVersion": null,
               "optional": true
             }

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-28T00:45:45.3107787\u002B00:00",
+  "generatedAt": "2026-12-13T03:34:21.6976740\u002B00:00",
   "mods": [
     {
       "repository": "Silverpine-Modding/Silverpine-Saelac-AcaciaCustomContentPatcher",
@@ -904,6 +904,31 @@
       ]
     },
     {
+      "repository": "Silverpine-Modding/Silverpine-Saelac-DialogueFactFocus",
+      "name": "Dialogue Fact Focus",
+      "description": "Standalone Silverpine BepInEx plugin that brings up to three relevant scene facts into NPC dialogue prompts.",
+      "repositoryUrl": "https://github.com/Silverpine-Modding/Silverpine-Saelac-DialogueFactFocus",
+      "status": "active",
+      "kind": "mod",
+      "notes": null,
+      "replacementRepository": null,
+      "replacementMinimumVersion": null,
+      "releaseTag": "v1.0.0",
+      "releaseUrl": "https://github.com/Silverpine-Modding/Silverpine-Saelac-DialogueFactFocus/releases/tag/v1.0.0",
+      "publishedAt": "2026-12-01T13:39:34Z",
+      "version": "1.0.0",
+      "components": [
+        {
+          "id": "com.silverpine.dialogue-fact-focus",
+          "name": "Dialogue Fact Focus",
+          "version": "1.0.0",
+          "assembly": "DialogueFactFocus",
+          "kind": "plugin",
+          "dependencies": []
+        }
+      ]
+    },
+    {
       "repository": "Silverpine-Modding/Silverpine-saelac-dynamic-relationships",
       "name": "Dynamic NPC Relationships",
       "description": "Save-scoped dynamic NPC-to-NPC relationships for Silverpine, built as a BepInEx plugin.",
@@ -1318,15 +1343,15 @@
       "notes": null,
       "replacementRepository": null,
       "replacementMinimumVersion": null,
-      "releaseTag": "v1.2.0",
-      "releaseUrl": "https://github.com/Silverpine-Modding/Silverpine-Saelac-NamedNPCProperty/releases/tag/v1.2.0",
-      "publishedAt": "2026-09-26T23:06:01Z",
-      "version": "1.2.0",
+      "releaseTag": "v1.3.0",
+      "releaseUrl": "https://github.com/Silverpine-Modding/Silverpine-Saelac-NamedNPCProperty/releases/tag/v1.3.0",
+      "publishedAt": "2026-11-28T06:50:43Z",
+      "version": "1.3.0",
       "components": [
         {
           "id": "Saelac.Silverpine.NamedNPCProperty",
           "name": "Named NPC Property",
-          "version": "1.2.0",
+          "version": "1.3.0",
           "assembly": "NamedNPCProperty",
           "kind": "plugin",
           "dependencies": [
@@ -1349,15 +1374,15 @@
       "notes": null,
       "replacementRepository": null,
       "replacementMinimumVersion": null,
-      "releaseTag": "v1.2.14",
-      "releaseUrl": "https://github.com/Silverpine-Modding/Silverpine-Saelac-NovelAIEndpoint/releases/tag/v1.2.14",
-      "publishedAt": "2026-10-27T01:30:39Z",
-      "version": "1.2.14",
+      "releaseTag": "v1.2.16",
+      "releaseUrl": "https://github.com/Silverpine-Modding/Silverpine-Saelac-NovelAIEndpoint/releases/tag/v1.2.16",
+      "publishedAt": "2026-12-01T13:39:40Z",
+      "version": "1.2.16",
       "components": [
         {
           "id": "com.silverpine.novelai-endpoint",
           "name": "NovelAI Endpoint",
-          "version": "1.2.14",
+          "version": "1.2.16",
           "assembly": "NovelAIEndpoint",
           "kind": "plugin",
           "dependencies": []
@@ -1804,6 +1829,37 @@
       ]
     },
     {
+      "repository": "Silverpine-Modding/Silverpine-Saelac-SaltyRacialTraits",
+      "name": "Salty Racial Traits",
+      "description": "Aquatic and Pheromones racial traits for Silverpine.",
+      "repositoryUrl": "https://github.com/Silverpine-Modding/Silverpine-Saelac-SaltyRacialTraits",
+      "status": "active",
+      "kind": "mod",
+      "notes": null,
+      "replacementRepository": null,
+      "replacementMinimumVersion": null,
+      "releaseTag": "v1.3.0",
+      "releaseUrl": "https://github.com/Silverpine-Modding/Silverpine-Saelac-SaltyRacialTraits/releases/tag/v1.3.0",
+      "publishedAt": "2026-12-13T03:33:40Z",
+      "version": "1.3.0",
+      "components": [
+        {
+          "id": "salt.silverpine.racialtraits",
+          "name": "Salty Racial Traits",
+          "version": "1.3.0",
+          "assembly": "SaltyRacialTraits",
+          "kind": "plugin",
+          "dependencies": [
+            {
+              "id": "Saelac.Silverpine.ModdingTools",
+              "minimumVersion": "1.15.0",
+              "optional": false
+            }
+          ]
+        }
+      ]
+    },
+    {
       "repository": "Silverpine-Modding/Silverpine-Saelac-SilverpineGuardSystem",
       "name": "Silverpine Guard System",
       "description": "SilverpineGuardSystem is a BepInEx plugin that expands Silverpine\u0027s built-in NeuralNPC call_guards function.",
@@ -1913,6 +1969,31 @@
               "optional": false
             }
           ]
+        }
+      ]
+    },
+    {
+      "repository": "Silverpine-Modding/Silverpine-Saelac-SlimeNerf",
+      "name": "SlimeNerf",
+      "description": "Standalone BepInEx plugin for Silverpine 1.7.3. Slimes close to melee range and apply Slowed on contact.",
+      "repositoryUrl": "https://github.com/Silverpine-Modding/Silverpine-Saelac-SlimeNerf",
+      "status": "active",
+      "kind": "mod",
+      "notes": null,
+      "replacementRepository": null,
+      "replacementMinimumVersion": null,
+      "releaseTag": "v1.0.1",
+      "releaseUrl": "https://github.com/Silverpine-Modding/Silverpine-Saelac-SlimeNerf/releases/tag/v1.0.1",
+      "publishedAt": "2026-12-13T03:33:08Z",
+      "version": "1.0.1",
+      "components": [
+        {
+          "id": "silverpine.slimenerf",
+          "name": "SlimeNerf",
+          "version": "1.0.1",
+          "assembly": "SlimeNerf",
+          "kind": "plugin",
+          "dependencies": []
         }
       ]
     },
@@ -2121,15 +2202,15 @@
       "notes": null,
       "replacementRepository": null,
       "replacementMinimumVersion": null,
-      "releaseTag": "v1.0.0",
-      "releaseUrl": "https://github.com/Silverpine-Modding/Silverpine-Saelac-WoodlandPassage/releases/tag/v1.0.0",
-      "publishedAt": "2026-11-22T01:34:18Z",
-      "version": "1.0.0",
+      "releaseTag": "v1.1.0",
+      "releaseUrl": "https://github.com/Silverpine-Modding/Silverpine-Saelac-WoodlandPassage/releases/tag/v1.1.0",
+      "publishedAt": "2026-12-13T03:30:49Z",
+      "version": "1.1.0",
       "components": [
         {
           "id": "silverpine.woodlandpassage",
           "name": "Woodland Passage",
-          "version": "1.0.0",
+          "version": "1.1.0",
           "assembly": "WoodlandPassage",
           "kind": "plugin",
           "dependencies": [

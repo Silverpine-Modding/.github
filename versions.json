@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-13T04:46:16.9716254\u002B00:00",
+  "generatedAt": "2026-12-13T04:50:52.9744867\u002B00:00",
   "mods": [
     {
       "repository": "Silverpine-Modding/Silverpine-Saelac-AcaciaCustomContentPatcher",
@@ -898,6 +898,37 @@
               "id": "Saelac.Silverpine.ModdingTools",
               "minimumVersion": "1.10.0",
               "optional": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "repository": "Silverpine-Modding/Silverpine-Saelac-DialogueConsequences",
+      "name": "Dialogue Consequences",
+      "description": "Let narrated NPC injuries and deaths affect the player in Silverpine. Fatal conversations end when the player selects Leave.",
+      "repositoryUrl": "https://github.com/Silverpine-Modding/Silverpine-Saelac-DialogueConsequences",
+      "status": "active",
+      "kind": "mod",
+      "notes": null,
+      "replacementRepository": null,
+      "replacementMinimumVersion": null,
+      "releaseTag": "v1.1.0",
+      "releaseUrl": "https://github.com/Silverpine-Modding/Silverpine-Saelac-DialogueConsequences/releases/tag/v1.1.0",
+      "publishedAt": "2026-12-13T04:48:56Z",
+      "version": "1.1.0",
+      "components": [
+        {
+          "id": "silverpine.dialogueconsequences",
+          "name": "Dialogue Consequences",
+          "version": "1.1.0",
+          "assembly": "DialogueConsequences",
+          "kind": "plugin",
+          "dependencies": [
+            {
+              "id": "salt.silverpine.conversationobserver",
+              "minimumVersion": null,
+              "optional": true
             }
           ]
         }

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-13T05:26:33.4493331\u002B00:00",
+  "generatedAt": "2026-12-15T18:13:47.6849601\u002B00:00",
   "mods": [
     {
       "repository": "Silverpine-Modding/Silverpine-Saelac-AcaciaCustomContentPatcher",
@@ -12,15 +12,15 @@
       "notes": null,
       "replacementRepository": null,
       "replacementMinimumVersion": null,
-      "releaseTag": "v1.0.0",
-      "releaseUrl": "https://github.com/Silverpine-Modding/Silverpine-Saelac-AcaciaCustomContentPatcher/releases/tag/v1.0.0",
-      "publishedAt": "2026-08-18T14:58:36Z",
-      "version": "1.0.0.0",
+      "releaseTag": "v1.1.0",
+      "releaseUrl": "https://github.com/Silverpine-Modding/Silverpine-Saelac-AcaciaCustomContentPatcher/releases/tag/v1.1.0",
+      "publishedAt": "2026-12-15T18:09:30Z",
+      "version": "1.1.0.0",
       "components": [
         {
           "id": "assembly:AcaciaCustomContentPatcher",
           "name": "AcaciaCustomContentPatcher",
-          "version": "1.0.0.0",
+          "version": "1.1.0.0",
           "assembly": "AcaciaCustomContentPatcher",
           "kind": "patcher",
           "dependencies": []
@@ -37,15 +37,15 @@
       "notes": null,
       "replacementRepository": null,
       "replacementMinimumVersion": null,
-      "releaseTag": "v2.3.2",
-      "releaseUrl": "https://github.com/Silverpine-Modding/Silverpine-Saelac-AcaciaUnlocked/releases/tag/v2.3.2",
-      "publishedAt": "2026-08-18T14:58:38Z",
-      "version": "2.3.2",
+      "releaseTag": "v2.3.3",
+      "releaseUrl": "https://github.com/Silverpine-Modding/Silverpine-Saelac-AcaciaUnlocked/releases/tag/v2.3.3",
+      "publishedAt": "2026-12-15T18:09:30Z",
+      "version": "2.3.3",
       "components": [
         {
           "id": "salt.silverpine.acaciaunlocked",
           "name": "Acacia Unlocked",
-          "version": "2.3.2",
+          "version": "2.3.3",
           "assembly": "AcaciaUnlocked",
           "kind": "plugin",
           "dependencies": []
@@ -62,15 +62,15 @@
       "notes": null,
       "replacementRepository": null,
       "replacementMinimumVersion": null,
-      "releaseTag": "v1.0.0",
-      "releaseUrl": "https://github.com/Silverpine-Modding/Silverpine-Saelac-AdaptiveLLMContext/releases/tag/v1.0.0",
-      "publishedAt": "2026-10-27T08:47:35Z",
-      "version": "1.0.0",
+      "releaseTag": "v1.0.1",
+      "releaseUrl": "https://github.com/Silverpine-Modding/Silverpine-Saelac-AdaptiveLLMContext/releases/tag/v1.0.1",
+      "publishedAt": "2026-12-15T18:09:30Z",
+      "version": "1.0.1",
       "components": [
         {
           "id": "renegadex.silverpine.adaptivellmcontext",
           "name": "Adaptive LLM Context",
-          "version": "1.0.0",
+          "version": "1.0.1",
           "assembly": "AdaptiveLLMContext",
           "kind": "plugin",
           "dependencies": [
@@ -124,15 +124,15 @@
       "notes": null,
       "replacementRepository": null,
       "replacementMinimumVersion": null,
-      "releaseTag": "v1.3.0",
-      "releaseUrl": "https://github.com/Silverpine-Modding/Silverpine-Saelac-AdditionalEquipmentSlots/releases/tag/v1.3.0",
-      "publishedAt": "2026-10-10T09:04:03Z",
-      "version": "1.3.0",
+      "releaseTag": "v1.3.1",
+      "releaseUrl": "https://github.com/Silverpine-Modding/Silverpine-Saelac-AdditionalEquipmentSlots/releases/tag/v1.3.1",
+      "publishedAt": "2026-12-15T18:09:30Z",
+      "version": "1.3.1",
       "components": [
         {
           "id": "renegadex.silverpine.additionalequipmentslots",
           "name": "Additional Equipment Slots",
-          "version": "1.3.0",
+          "version": "1.3.1",
           "assembly": "AdditionalEquipmentSlots",
           "kind": "plugin",
           "dependencies": [
@@ -155,15 +155,15 @@
       "notes": null,
       "replacementRepository": null,
       "replacementMinimumVersion": null,
-      "releaseTag": "v1.7.0",
-      "releaseUrl": "https://github.com/Silverpine-Modding/Silverpine-Saelac-AdventurersGuild/releases/tag/v1.7.0",
-      "publishedAt": "2026-11-22T01:32:33Z",
-      "version": "1.7.0",
+      "releaseTag": "v1.7.1",
+      "releaseUrl": "https://github.com/Silverpine-Modding/Silverpine-Saelac-AdventurersGuild/releases/tag/v1.7.1",
+      "publishedAt": "2026-12-15T18:09:41Z",
+      "version": "1.7.1",
       "components": [
         {
           "id": "silverpine.adventurersguild",
           "name": "Adventurers\u2019 Guild",
-          "version": "1.7.0",
+          "version": "1.7.1",
           "assembly": "AdventurersGuild",
           "kind": "plugin",
           "dependencies": [
@@ -191,15 +191,15 @@
       "notes": null,
       "replacementRepository": null,
       "replacementMinimumVersion": null,
-      "releaseTag": "v1.2.1",
-      "releaseUrl": "https://github.com/Silverpine-Modding/Silverpine-Saelac-ArrivalMeetings/releases/tag/v1.2.1",
-      "publishedAt": "2026-09-15T10:25:25Z",
-      "version": "1.2.1",
+      "releaseTag": "v1.2.2",
+      "releaseUrl": "https://github.com/Silverpine-Modding/Silverpine-Saelac-ArrivalMeetings/releases/tag/v1.2.2",
+      "publishedAt": "2026-12-15T15:16:48Z",
+      "version": "1.2.2",
       "components": [
         {
           "id": "Saelac.Silverpine.ArrivalMeetings",
           "name": "Arrival Meetings",
-          "version": "1.2.1",
+          "version": "1.2.2",
           "assembly": "ArrivalMeetings",
           "kind": "plugin",
           "dependencies": [
@@ -222,15 +222,15 @@
       "notes": null,
       "replacementRepository": null,
       "replacementMinimumVersion": null,
-      "releaseTag": "v1.3.1",
-      "releaseUrl": "https://github.com/Silverpine-Modding/Silverpine-Saelac-AttributeExpansion/releases/tag/v1.3.1",
-      "publishedAt": "2026-10-31T14:23:59Z",
-      "version": "1.3.1",
+      "releaseTag": "v1.3.2",
+      "releaseUrl": "https://github.com/Silverpine-Modding/Silverpine-Saelac-AttributeExpansion/releases/tag/v1.3.2",
+      "publishedAt": "2026-12-15T18:09:42Z",
+      "version": "1.3.2",
       "components": [
         {
           "id": "renegadex.silverpine.attributeexpansion",
           "name": "Attribute Expansion",
-          "version": "1.3.1",
+          "version": "1.3.2",
           "assembly": "AttributeExpansion",
           "kind": "plugin",
           "dependencies": [
@@ -401,15 +401,15 @@
       "notes": null,
       "replacementRepository": null,
       "replacementMinimumVersion": null,
-      "releaseTag": "v0.2.14",
-      "releaseUrl": "https://github.com/Silverpine-Modding/Silverpine-Saelac-CompanionParty/releases/tag/v0.2.14",
-      "publishedAt": "2026-12-13T03:34:44Z",
-      "version": "0.2.14",
+      "releaseTag": "v0.2.18",
+      "releaseUrl": "https://github.com/Silverpine-Modding/Silverpine-Saelac-CompanionParty/releases/tag/v0.2.18",
+      "publishedAt": "2026-12-15T18:09:43Z",
+      "version": "0.2.18",
       "components": [
         {
           "id": "silverpine.companionparty",
           "name": "Companion Party",
-          "version": "0.2.14",
+          "version": "0.2.18",
           "assembly": "CompanionParty",
           "kind": "plugin",
           "dependencies": [
@@ -452,15 +452,15 @@
       "notes": null,
       "replacementRepository": null,
       "replacementMinimumVersion": null,
-      "releaseTag": "v1.0.5",
-      "releaseUrl": "https://github.com/Silverpine-Modding/Silverpine-Saelac-ConversationObserver/releases/tag/v1.0.5",
-      "publishedAt": "2026-09-17T13:15:30Z",
-      "version": "1.0.5",
+      "releaseTag": "v1.0.6",
+      "releaseUrl": "https://github.com/Silverpine-Modding/Silverpine-Saelac-ConversationObserver/releases/tag/v1.0.6",
+      "publishedAt": "2026-12-15T18:09:42Z",
+      "version": "1.0.6",
       "components": [
         {
           "id": "salt.silverpine.conversationobserver",
           "name": "Conversation Observer",
-          "version": "1.0.5",
+          "version": "1.0.6",
           "assembly": "ConversationObserver",
           "kind": "plugin",
           "dependencies": [
@@ -483,18 +483,24 @@
       "notes": null,
       "replacementRepository": null,
       "replacementMinimumVersion": null,
-      "releaseTag": "v1.1.1",
-      "releaseUrl": "https://github.com/Silverpine-Modding/Silverpine-Saelac-ConversationParticipantPicker/releases/tag/v1.1.1",
-      "publishedAt": "2026-10-27T00:13:54Z",
-      "version": "1.1.1",
+      "releaseTag": "v1.1.2",
+      "releaseUrl": "https://github.com/Silverpine-Modding/Silverpine-Saelac-ConversationParticipantPicker/releases/tag/v1.1.2",
+      "publishedAt": "2026-12-15T18:09:52Z",
+      "version": "1.1.2",
       "components": [
         {
           "id": "salt.silverpine.conversationparticipantpicker",
           "name": "Conversation Participant Picker",
-          "version": "1.1.1",
+          "version": "1.1.2",
           "assembly": "ConversationParticipantPicker",
           "kind": "plugin",
-          "dependencies": []
+          "dependencies": [
+            {
+              "id": "salt.silverpine.acaciaunlocked",
+              "minimumVersion": null,
+              "optional": true
+            }
+          ]
         }
       ]
     },
@@ -508,15 +514,15 @@
       "notes": null,
       "replacementRepository": null,
       "replacementMinimumVersion": null,
-      "releaseTag": "v1.6.5",
-      "releaseUrl": "https://github.com/Silverpine-Modding/Silverpine-saelac-custom-rumors/releases/tag/v1.6.5",
-      "publishedAt": "2026-10-27T01:29:00Z",
-      "version": "1.6.5",
+      "releaseTag": "v1.6.6",
+      "releaseUrl": "https://github.com/Silverpine-Modding/Silverpine-saelac-custom-rumors/releases/tag/v1.6.6",
+      "publishedAt": "2026-12-15T18:10:05Z",
+      "version": "1.6.6",
       "components": [
         {
           "id": "renegadex.silverpine.customrumors",
           "name": "Custom Rumors",
-          "version": "1.6.5",
+          "version": "1.6.6",
           "assembly": "CustomRumors",
           "kind": "plugin",
           "dependencies": [
@@ -539,15 +545,15 @@
       "notes": null,
       "replacementRepository": null,
       "replacementMinimumVersion": null,
-      "releaseTag": "v1.7.0",
-      "releaseUrl": "https://github.com/Silverpine-Modding/Silverpine-Saelac-CustomCraftingRecipes/releases/tag/v1.7.0",
-      "publishedAt": "2026-11-22T01:32:45Z",
-      "version": "1.7.0",
+      "releaseTag": "v1.7.1",
+      "releaseUrl": "https://github.com/Silverpine-Modding/Silverpine-Saelac-CustomCraftingRecipes/releases/tag/v1.7.1",
+      "publishedAt": "2026-12-15T18:09:53Z",
+      "version": "1.7.1",
       "components": [
         {
           "id": "renegadex.silverpine.customcraftingrecipes",
           "name": "Custom Crafting Recipes",
-          "version": "1.7.0",
+          "version": "1.7.1",
           "assembly": "CustomCraftingRecipes",
           "kind": "plugin",
           "dependencies": [
@@ -575,15 +581,15 @@
       "notes": null,
       "replacementRepository": null,
       "replacementMinimumVersion": null,
-      "releaseTag": "v1.4.4",
-      "releaseUrl": "https://github.com/Silverpine-Modding/Silverpine-Saelac-CustomEnemyLoader/releases/tag/v1.4.4",
-      "publishedAt": "2026-11-02T23:17:44Z",
-      "version": "1.4.4",
+      "releaseTag": "v1.4.5",
+      "releaseUrl": "https://github.com/Silverpine-Modding/Silverpine-Saelac-CustomEnemyLoader/releases/tag/v1.4.5",
+      "publishedAt": "2026-12-15T18:09:53Z",
+      "version": "1.4.5",
       "components": [
         {
           "id": "renegadex.silverpine.customenemyloader",
           "name": "Custom Enemy Loader",
-          "version": "1.4.4",
+          "version": "1.4.5",
           "assembly": "CustomEnemyLoader",
           "kind": "plugin",
           "dependencies": [
@@ -611,15 +617,15 @@
       "notes": null,
       "replacementRepository": null,
       "replacementMinimumVersion": null,
-      "releaseTag": "v1.9.0",
-      "releaseUrl": "https://github.com/Silverpine-Modding/Silverpine-Saelac-CustomGrowables/releases/tag/v1.9.0",
-      "publishedAt": "2026-11-22T01:32:52Z",
-      "version": "1.9.0",
+      "releaseTag": "v1.9.1",
+      "releaseUrl": "https://github.com/Silverpine-Modding/Silverpine-Saelac-CustomGrowables/releases/tag/v1.9.1",
+      "publishedAt": "2026-12-15T18:09:55Z",
+      "version": "1.9.1",
       "components": [
         {
           "id": "renegadex.silverpine.customgrowables",
           "name": "Custom Growables",
-          "version": "1.9.0",
+          "version": "1.9.1",
           "assembly": "CustomGrowables",
           "kind": "plugin",
           "dependencies": [
@@ -672,15 +678,15 @@
       "notes": null,
       "replacementRepository": null,
       "replacementMinimumVersion": null,
-      "releaseTag": "v3.0.9",
-      "releaseUrl": "https://github.com/Silverpine-Modding/Silverpine-Saelac-CustomItemLoader/releases/tag/v3.0.9",
-      "publishedAt": "2026-11-02T23:17:42Z",
-      "version": "3.0.9",
+      "releaseTag": "v3.0.10",
+      "releaseUrl": "https://github.com/Silverpine-Modding/Silverpine-Saelac-CustomItemLoader/releases/tag/v3.0.10",
+      "publishedAt": "2026-12-15T18:10:04Z",
+      "version": "3.0.10",
       "components": [
         {
           "id": "renegadex.silverpine.customitemloader",
           "name": "Custom Item Loader",
-          "version": "3.0.9",
+          "version": "3.0.10",
           "assembly": "CustomItemLoader",
           "kind": "plugin",
           "dependencies": [
@@ -809,21 +815,21 @@
       "notes": null,
       "replacementRepository": null,
       "replacementMinimumVersion": null,
-      "releaseTag": "v1.1.1",
-      "releaseUrl": "https://github.com/Silverpine-Modding/Silverpine-Saelac-CustomWorldSetup/releases/tag/v1.1.1",
-      "publishedAt": "2026-11-14T18:25:59Z",
-      "version": "1.1.1",
+      "releaseTag": "v1.1.2",
+      "releaseUrl": "https://github.com/Silverpine-Modding/Silverpine-Saelac-CustomWorldSetup/releases/tag/v1.1.2",
+      "publishedAt": "2026-12-15T18:10:06Z",
+      "version": "1.1.2",
       "components": [
         {
           "id": "renegadex.silverpine.acaciadenrelocator",
           "name": "Acacia\u0027s Den Relocator",
-          "version": "1.1.1",
+          "version": "1.1.2",
           "assembly": "AcaciaDenRelocator",
           "kind": "plugin",
           "dependencies": [
             {
               "id": "renegadex.silverpine.customworldsetup",
-              "minimumVersion": "1.1.1",
+              "minimumVersion": "1.1.2",
               "optional": false
             }
           ]
@@ -831,7 +837,7 @@
         {
           "id": "renegadex.silverpine.customworldsetup",
           "name": "Custom World Setup",
-          "version": "1.1.1",
+          "version": "1.1.2",
           "assembly": "CustomWorldSetup",
           "kind": "plugin",
           "dependencies": [
@@ -845,13 +851,13 @@
         {
           "id": "renegadex.silverpine.orianalakerelocator",
           "name": "Oriana Lake Relocator",
-          "version": "1.1.1",
+          "version": "1.1.2",
           "assembly": "OrianaLakeRelocator",
           "kind": "plugin",
           "dependencies": [
             {
               "id": "renegadex.silverpine.customworldsetup",
-              "minimumVersion": "1.1.1",
+              "minimumVersion": "1.1.2",
               "optional": false
             }
           ]
@@ -859,13 +865,13 @@
         {
           "id": "renegadex.silverpine.orsoncabinrelocator",
           "name": "Orson Cabin Relocator",
-          "version": "1.2.1",
+          "version": "1.2.2",
           "assembly": "OrsonCabinRelocator",
           "kind": "plugin",
           "dependencies": [
             {
               "id": "renegadex.silverpine.customworldsetup",
-              "minimumVersion": "1.1.1",
+              "minimumVersion": "1.1.2",
               "optional": false
             }
           ]
@@ -1005,15 +1011,15 @@
       "notes": null,
       "replacementRepository": null,
       "replacementMinimumVersion": null,
-      "releaseTag": "v1.19.0",
-      "releaseUrl": "https://github.com/Silverpine-Modding/Silverpine-saelac-dynamic-relationships/releases/tag/v1.19.0",
-      "publishedAt": "2026-08-26T14:12:42Z",
-      "version": "1.19.0",
+      "releaseTag": "v1.19.1",
+      "releaseUrl": "https://github.com/Silverpine-Modding/Silverpine-saelac-dynamic-relationships/releases/tag/v1.19.1",
+      "publishedAt": "2026-12-15T18:10:06Z",
+      "version": "1.19.1",
       "components": [
         {
           "id": "renegadex.silverpine.dynamicnpcrelationships",
           "name": "Dynamic NPC Relationships",
-          "version": "1.19.0",
+          "version": "1.19.1",
           "assembly": "DynamicNPCRelationships",
           "kind": "plugin",
           "dependencies": [
@@ -1111,15 +1117,15 @@
       "notes": null,
       "replacementRepository": null,
       "replacementMinimumVersion": null,
-      "releaseTag": "v1.0.1",
-      "releaseUrl": "https://github.com/Silverpine-Modding/Silverpine-Saelac-FollowNPC/releases/tag/v1.0.1",
-      "publishedAt": "2026-09-09T12:56:52Z",
-      "version": "1.0.1",
+      "releaseTag": "v1.1.0",
+      "releaseUrl": "https://github.com/Silverpine-Modding/Silverpine-Saelac-FollowNPC/releases/tag/v1.1.0",
+      "publishedAt": "2026-12-15T18:10:16Z",
+      "version": "1.1.0",
       "components": [
         {
           "id": "Saelac.Silverpine.FollowNPC",
           "name": "Follow NPC",
-          "version": "1.0.1",
+          "version": "1.1.0",
           "assembly": "FollowNPC",
           "kind": "plugin",
           "dependencies": [
@@ -1142,15 +1148,15 @@
       "notes": null,
       "replacementRepository": null,
       "replacementMinimumVersion": null,
-      "releaseTag": "v1.1.0",
-      "releaseUrl": "https://github.com/Silverpine-Modding/Silverpine-Saelac-InstantDialoguePatcher/releases/tag/v1.1.0",
-      "publishedAt": "2026-10-25T12:42:45Z",
-      "version": "1.1.0.0",
+      "releaseTag": "v1.2.0",
+      "releaseUrl": "https://github.com/Silverpine-Modding/Silverpine-Saelac-InstantDialoguePatcher/releases/tag/v1.2.0",
+      "publishedAt": "2026-12-15T18:10:18Z",
+      "version": "1.2.0.0",
       "components": [
         {
           "id": "assembly:InstantDialoguePatcher",
           "name": "InstantDialoguePatcher",
-          "version": "1.1.0.0",
+          "version": "1.2.0.0",
           "assembly": "InstantDialoguePatcher",
           "kind": "patcher",
           "dependencies": []
@@ -1198,15 +1204,15 @@
       "notes": null,
       "replacementRepository": null,
       "replacementMinimumVersion": null,
-      "releaseTag": "v1.0.0",
-      "releaseUrl": "https://github.com/Silverpine-Modding/Silverpine-Saelac-LLMPromptLogger/releases/tag/v1.0.0",
-      "publishedAt": "2026-09-15T14:25:07Z",
-      "version": "1.0.0",
+      "releaseTag": "v1.0.1",
+      "releaseUrl": "https://github.com/Silverpine-Modding/Silverpine-Saelac-LLMPromptLogger/releases/tag/v1.0.1",
+      "publishedAt": "2026-12-15T18:10:18Z",
+      "version": "1.0.1",
       "components": [
         {
           "id": "renegadex.silverpine.llmpromptlogger",
           "name": "LLM Prompt Logger",
-          "version": "1.0.0",
+          "version": "1.0.1",
           "assembly": "LLMPromptLogger",
           "kind": "plugin",
           "dependencies": []
@@ -1223,15 +1229,15 @@
       "notes": null,
       "replacementRepository": null,
       "replacementMinimumVersion": null,
-      "releaseTag": "v1.1.1",
-      "releaseUrl": "https://github.com/Silverpine-Modding/Silverpine-Saelac-LuaRoutineExtensions/releases/tag/v1.1.1",
-      "publishedAt": "2026-09-14T11:36:19Z",
-      "version": "1.1.1",
+      "releaseTag": "v1.1.2",
+      "releaseUrl": "https://github.com/Silverpine-Modding/Silverpine-Saelac-LuaRoutineExtensions/releases/tag/v1.1.2",
+      "publishedAt": "2026-12-15T18:10:18Z",
+      "version": "1.1.2",
       "components": [
         {
           "id": "renegadex.silverpine.luaroutineextensions",
           "name": "Lua Routine Extensions",
-          "version": "1.1.1",
+          "version": "1.1.2",
           "assembly": "LuaRoutineExtensions",
           "kind": "plugin",
           "dependencies": []
@@ -1248,15 +1254,15 @@
       "notes": null,
       "replacementRepository": null,
       "replacementMinimumVersion": null,
-      "releaseTag": "v1.0.0",
-      "releaseUrl": "https://github.com/Silverpine-Modding/Silverpine-Saelac-MissingNPCRelationshipSaveBypass/releases/tag/v1.0.0",
-      "publishedAt": "2026-08-18T14:59:14Z",
-      "version": "1.0.0",
+      "releaseTag": "v1.0.1",
+      "releaseUrl": "https://github.com/Silverpine-Modding/Silverpine-Saelac-MissingNPCRelationshipSaveBypass/releases/tag/v1.0.1",
+      "publishedAt": "2026-12-15T18:10:27Z",
+      "version": "1.0.1",
       "components": [
         {
           "id": "renegadex.silverpine.missingnpcrelationshipsavebypass",
           "name": "Missing NPC Relationship Save Bypass",
-          "version": "1.0.0",
+          "version": "1.0.1",
           "assembly": "MissingNPCRelationshipSaveBypass",
           "kind": "plugin",
           "dependencies": []
@@ -1273,15 +1279,15 @@
       "notes": null,
       "replacementRepository": null,
       "replacementMinimumVersion": null,
-      "releaseTag": "v1.15.0",
-      "releaseUrl": "https://github.com/Silverpine-Modding/Silverpine-Saelac-Modding-Tools/releases/tag/v1.15.0",
-      "publishedAt": "2026-12-13T03:34:48Z",
-      "version": "1.15.0",
+      "releaseTag": "v1.15.1",
+      "releaseUrl": "https://github.com/Silverpine-Modding/Silverpine-Saelac-Modding-Tools/releases/tag/v1.15.1",
+      "publishedAt": "2026-12-15T18:10:30Z",
+      "version": "1.15.1",
       "components": [
         {
           "id": "Saelac.Silverpine.ModdingTools",
           "name": "Modding Tools Menu",
-          "version": "1.15.0",
+          "version": "1.15.1",
           "assembly": "ModdingTools",
           "kind": "plugin",
           "dependencies": []
@@ -1289,13 +1295,13 @@
         {
           "id": "renegadex.silverpine.moddingtools",
           "name": "Modding Tools Legacy GUID Compatibility",
-          "version": "1.15.0",
+          "version": "1.15.1",
           "assembly": "ModdingTools",
           "kind": "plugin",
           "dependencies": [
             {
               "id": "Saelac.Silverpine.ModdingTools",
-              "minimumVersion": "1.15.0",
+              "minimumVersion": "1.15.1",
               "optional": false
             }
           ]
@@ -1312,15 +1318,15 @@
       "notes": null,
       "replacementRepository": null,
       "replacementMinimumVersion": null,
-      "releaseTag": "v1.0.1",
-      "releaseUrl": "https://github.com/Silverpine-Modding/Silverpine-Saelac-ModUpdateChecker/releases/tag/v1.0.1",
-      "publishedAt": "2026-10-27T01:03:32Z",
-      "version": "1.0.1",
+      "releaseTag": "v1.0.2",
+      "releaseUrl": "https://github.com/Silverpine-Modding/Silverpine-Saelac-ModUpdateChecker/releases/tag/v1.0.2",
+      "publishedAt": "2026-12-15T18:10:30Z",
+      "version": "1.0.2",
       "components": [
         {
           "id": "Saelac.Silverpine.ModUpdateChecker",
           "name": "Mod Update Checker",
-          "version": "1.0.1",
+          "version": "1.0.2",
           "assembly": "ModUpdateChecker",
           "kind": "plugin",
           "dependencies": [
@@ -1343,15 +1349,15 @@
       "notes": null,
       "replacementRepository": null,
       "replacementMinimumVersion": null,
-      "releaseTag": "v1.6.5",
-      "releaseUrl": "https://github.com/Silverpine-Modding/Silverpine-Saelac-MonsterDialogue/releases/tag/v1.6.5",
-      "publishedAt": "2026-09-06T20:23:36Z",
-      "version": "1.6.5",
+      "releaseTag": "v1.6.6",
+      "releaseUrl": "https://github.com/Silverpine-Modding/Silverpine-Saelac-MonsterDialogue/releases/tag/v1.6.6",
+      "publishedAt": "2026-12-15T18:10:30Z",
+      "version": "1.6.6",
       "components": [
         {
           "id": "Saelac.Silverpine.MonsterDialogue",
           "name": "Monster Dialogue",
-          "version": "1.6.5",
+          "version": "1.6.6",
           "assembly": "MonsterDialogue",
           "kind": "plugin",
           "dependencies": [
@@ -1379,15 +1385,15 @@
       "notes": null,
       "replacementRepository": null,
       "replacementMinimumVersion": null,
-      "releaseTag": "v1.0.0",
-      "releaseUrl": "https://github.com/Silverpine-Modding/Silverpine-Saelac-MultiNPCConversationResume/releases/tag/v1.0.0",
-      "publishedAt": "2026-10-25T12:45:42Z",
-      "version": "1.0.0",
+      "releaseTag": "v1.0.1",
+      "releaseUrl": "https://github.com/Silverpine-Modding/Silverpine-Saelac-MultiNPCConversationResume/releases/tag/v1.0.1",
+      "publishedAt": "2026-12-15T18:10:38Z",
+      "version": "1.0.1",
       "components": [
         {
           "id": "Saelac.Silverpine.MultiNPCConversationResume",
           "name": "Multi-NPC Conversation Resume",
-          "version": "1.0.0",
+          "version": "1.0.1",
           "assembly": "MultiNPCConversationResume",
           "kind": "plugin",
           "dependencies": [
@@ -1410,15 +1416,15 @@
       "notes": null,
       "replacementRepository": null,
       "replacementMinimumVersion": null,
-      "releaseTag": "v1.3.0",
-      "releaseUrl": "https://github.com/Silverpine-Modding/Silverpine-Saelac-NamedNPCProperty/releases/tag/v1.3.0",
-      "publishedAt": "2026-11-28T06:50:43Z",
-      "version": "1.3.0",
+      "releaseTag": "v1.3.1",
+      "releaseUrl": "https://github.com/Silverpine-Modding/Silverpine-Saelac-NamedNPCProperty/releases/tag/v1.3.1",
+      "publishedAt": "2026-12-15T14:15:30Z",
+      "version": "1.3.1",
       "components": [
         {
           "id": "Saelac.Silverpine.NamedNPCProperty",
           "name": "Named NPC Property",
-          "version": "1.3.0",
+          "version": "1.3.1",
           "assembly": "NamedNPCProperty",
           "kind": "plugin",
           "dependencies": [
@@ -1441,15 +1447,15 @@
       "notes": null,
       "replacementRepository": null,
       "replacementMinimumVersion": null,
-      "releaseTag": "v1.2.16",
-      "releaseUrl": "https://github.com/Silverpine-Modding/Silverpine-Saelac-NovelAIEndpoint/releases/tag/v1.2.16",
-      "publishedAt": "2026-12-01T13:39:40Z",
-      "version": "1.2.16",
+      "releaseTag": "v1.2.17",
+      "releaseUrl": "https://github.com/Silverpine-Modding/Silverpine-Saelac-NovelAIEndpoint/releases/tag/v1.2.17",
+      "publishedAt": "2026-12-15T18:10:42Z",
+      "version": "1.2.17",
       "components": [
         {
           "id": "com.silverpine.novelai-endpoint",
           "name": "NovelAI Endpoint",
-          "version": "1.2.16",
+          "version": "1.2.17",
           "assembly": "NovelAIEndpoint",
           "kind": "plugin",
           "dependencies": []
@@ -1527,15 +1533,15 @@
       "notes": null,
       "replacementRepository": null,
       "replacementMinimumVersion": null,
-      "releaseTag": "v1.0.1",
-      "releaseUrl": "https://github.com/Silverpine-Modding/Silverpine-Saelac-NPCRoutineErrorReporter/releases/tag/v1.0.1",
-      "publishedAt": "2026-09-15T14:19:44Z",
-      "version": "1.0.1",
+      "releaseTag": "v1.0.2",
+      "releaseUrl": "https://github.com/Silverpine-Modding/Silverpine-Saelac-NPCRoutineErrorReporter/releases/tag/v1.0.2",
+      "publishedAt": "2026-12-15T18:10:42Z",
+      "version": "1.0.2",
       "components": [
         {
           "id": "Saelac.Silverpine.NPCRoutineErrorReporter",
           "name": "NPC Routine Error Reporter",
-          "version": "1.0.1",
+          "version": "1.0.2",
           "assembly": "NPCRoutineErrorReporter",
           "kind": "plugin",
           "dependencies": [
@@ -1589,15 +1595,15 @@
       "notes": null,
       "replacementRepository": null,
       "replacementMinimumVersion": null,
-      "releaseTag": "v1.4.0",
-      "releaseUrl": "https://github.com/Silverpine-Modding/Silverpine-Saelac-PlayerCharacterSpriteScaler/releases/tag/v1.4.0",
-      "publishedAt": "2026-08-18T14:59:18Z",
-      "version": "1.4.0",
+      "releaseTag": "v1.4.1",
+      "releaseUrl": "https://github.com/Silverpine-Modding/Silverpine-Saelac-PlayerCharacterSpriteScaler/releases/tag/v1.4.1",
+      "publishedAt": "2026-12-15T18:10:42Z",
+      "version": "1.4.1",
       "components": [
         {
           "id": "salt.silverpine.playercharacterspritescaler",
           "name": "Player Character Sprite Scaler",
-          "version": "1.4.0",
+          "version": "1.4.1",
           "assembly": "PlayerCharacterSpriteScaler",
           "kind": "plugin",
           "dependencies": []
@@ -1670,15 +1676,15 @@
       "notes": null,
       "replacementRepository": null,
       "replacementMinimumVersion": null,
-      "releaseTag": "v1.0.2",
-      "releaseUrl": "https://github.com/Silverpine-Modding/Silverpine-Saelac-QOLCharSelector/releases/tag/v1.0.2",
-      "publishedAt": "2026-10-27T01:30:51Z",
-      "version": "1.0.2",
+      "releaseTag": "v1.0.3",
+      "releaseUrl": "https://github.com/Silverpine-Modding/Silverpine-Saelac-QOLCharSelector/releases/tag/v1.0.3",
+      "publishedAt": "2026-12-15T18:10:50Z",
+      "version": "1.0.3",
       "components": [
         {
           "id": "renegadex.silverpine.qolcharselector",
           "name": "QOLCharSelector",
-          "version": "1.0.2",
+          "version": "1.0.3",
           "assembly": "QOLCharSelector",
           "kind": "plugin",
           "dependencies": [
@@ -1701,15 +1707,15 @@
       "notes": null,
       "replacementRepository": null,
       "replacementMinimumVersion": null,
-      "releaseTag": "v1.3.2",
-      "releaseUrl": "https://github.com/Silverpine-Modding/Silverpine-Saelac-QOLNPCSelector/releases/tag/v1.3.2",
-      "publishedAt": "2026-10-27T01:31:03Z",
-      "version": "1.3.2",
+      "releaseTag": "v1.4.0",
+      "releaseUrl": "https://github.com/Silverpine-Modding/Silverpine-Saelac-QOLNPCSelector/releases/tag/v1.4.0",
+      "publishedAt": "2026-12-15T18:10:53Z",
+      "version": "1.4.0",
       "components": [
         {
           "id": "renegadex.silverpine.qolnpcselector",
           "name": "QOLNPCSelector",
-          "version": "1.3.2",
+          "version": "1.4.0",
           "assembly": "QOLNPCSelector",
           "kind": "plugin",
           "dependencies": []
@@ -1726,15 +1732,15 @@
       "notes": null,
       "replacementRepository": null,
       "replacementMinimumVersion": null,
-      "releaseTag": "v1.0.3",
-      "releaseUrl": "https://github.com/Silverpine-Modding/Silverpine-Saelac-QuitToMainMenu/releases/tag/v1.0.3",
-      "publishedAt": "2026-12-13T05:25:25Z",
-      "version": "1.0.3",
+      "releaseTag": "v1.0.4",
+      "releaseUrl": "https://github.com/Silverpine-Modding/Silverpine-Saelac-QuitToMainMenu/releases/tag/v1.0.4",
+      "publishedAt": "2026-12-15T18:10:53Z",
+      "version": "1.0.4",
       "components": [
         {
           "id": "Saelac.Silverpine.QuitToMainMenu",
           "name": "Quit to Main Menu",
-          "version": "1.0.3",
+          "version": "1.0.4",
           "assembly": "QuitToMainMenu",
           "kind": "plugin",
           "dependencies": [
@@ -1782,15 +1788,15 @@
       "notes": null,
       "replacementRepository": null,
       "replacementMinimumVersion": null,
-      "releaseTag": "v1.1.0",
-      "releaseUrl": "https://github.com/Silverpine-Modding/Silverpine-Saelac-Revealing/releases/tag/v1.1.0",
-      "publishedAt": "2026-11-21T06:29:51Z",
-      "version": "1.1.0",
+      "releaseTag": "v1.1.1",
+      "releaseUrl": "https://github.com/Silverpine-Modding/Silverpine-Saelac-Revealing/releases/tag/v1.1.1",
+      "publishedAt": "2026-12-15T18:10:53Z",
+      "version": "1.1.1",
       "components": [
         {
           "id": "renegadex.silverpine.revealing",
           "name": "Revealing",
-          "version": "1.1.0",
+          "version": "1.1.1",
           "assembly": "Revealing",
           "kind": "plugin",
           "dependencies": [
@@ -1818,15 +1824,15 @@
       "notes": null,
       "replacementRepository": null,
       "replacementMinimumVersion": null,
-      "releaseTag": "v0.3.0",
-      "releaseUrl": "https://github.com/Silverpine-Modding/Silverpine-Saelac-RpgCombat/releases/tag/v0.3.0",
-      "publishedAt": "2026-12-13T03:35:08Z",
-      "version": "0.3.0",
+      "releaseTag": "v0.3.1",
+      "releaseUrl": "https://github.com/Silverpine-Modding/Silverpine-Saelac-RpgCombat/releases/tag/v0.3.1",
+      "publishedAt": "2026-12-15T18:11:16Z",
+      "version": "0.3.1",
       "components": [
         {
           "id": "silverpine.rpgcombat",
           "name": "Silverpine RPG Combat",
-          "version": "0.3.0",
+          "version": "0.3.1",
           "assembly": "SilverpineRpgCombat",
           "kind": "plugin",
           "dependencies": [
@@ -1879,15 +1885,15 @@
       "notes": null,
       "replacementRepository": null,
       "replacementMinimumVersion": null,
-      "releaseTag": "v2.12.3",
-      "releaseUrl": "https://github.com/Silverpine-Modding/Silverpine-Saelac-RuntimeNPCEditor/releases/tag/v2.12.3",
-      "publishedAt": "2026-10-27T01:31:15Z",
-      "version": "2.12.3",
+      "releaseTag": "v2.13.0",
+      "releaseUrl": "https://github.com/Silverpine-Modding/Silverpine-Saelac-RuntimeNPCEditor/releases/tag/v2.13.0",
+      "publishedAt": "2026-12-15T18:11:01Z",
+      "version": "2.13.0",
       "components": [
         {
           "id": "renegadex.silverpine.runtimenpceditor",
           "name": "Runtime NPC Editor",
-          "version": "2.12.3",
+          "version": "2.13.0",
           "assembly": "RuntimeNPCEditor",
           "kind": "plugin",
           "dependencies": [
@@ -1910,21 +1916,21 @@
       "notes": null,
       "replacementRepository": null,
       "replacementMinimumVersion": null,
-      "releaseTag": "v1.4.0",
-      "releaseUrl": "https://github.com/Silverpine-Modding/Silverpine-Saelac-SaltDialogueImpersonator/releases/tag/v1.4.0",
-      "publishedAt": "2026-08-26T22:10:59Z",
-      "version": "1.4.0",
+      "releaseTag": "v1.4.1",
+      "releaseUrl": "https://github.com/Silverpine-Modding/Silverpine-Saelac-SaltDialogueImpersonator/releases/tag/v1.4.1",
+      "publishedAt": "2026-12-15T18:11:05Z",
+      "version": "1.4.1",
       "components": [
         {
           "id": "salt.silverpine.dialogueimpersonator",
           "name": "Salt Dialogue Impersonator",
-          "version": "1.4.0",
+          "version": "1.4.1",
           "assembly": "SaltDialogueImpersonator",
           "kind": "plugin",
           "dependencies": [
             {
               "id": "Saelac.Silverpine.ModdingTools",
-              "minimumVersion": "1.9.0",
+              "minimumVersion": "1.9.1",
               "optional": false
             }
           ]
@@ -1941,15 +1947,15 @@
       "notes": null,
       "replacementRepository": null,
       "replacementMinimumVersion": null,
-      "releaseTag": "v0.28.1",
-      "releaseUrl": "https://github.com/Silverpine-Modding/Silverpine-Saelac-SaltExtraDebug/releases/tag/v0.28.1",
-      "publishedAt": "2026-12-13T04:34:37Z",
-      "version": "0.28.1",
+      "releaseTag": "v0.29.0",
+      "releaseUrl": "https://github.com/Silverpine-Modding/Silverpine-Saelac-SaltExtraDebug/releases/tag/v0.29.0",
+      "publishedAt": "2026-12-15T18:11:06Z",
+      "version": "0.29.0",
       "components": [
         {
           "id": "salt.silverpine.extradebug",
           "name": "Salt Extra Debug",
-          "version": "0.28.1",
+          "version": "0.29.0",
           "assembly": "SaltExtraDebug",
           "kind": "plugin",
           "dependencies": [
@@ -1977,15 +1983,15 @@
       "notes": null,
       "replacementRepository": null,
       "replacementMinimumVersion": null,
-      "releaseTag": "v1.3.0",
-      "releaseUrl": "https://github.com/Silverpine-Modding/Silverpine-Saelac-SaltyRacialTraits/releases/tag/v1.3.0",
-      "publishedAt": "2026-12-13T03:33:40Z",
-      "version": "1.3.0",
+      "releaseTag": "v1.3.1",
+      "releaseUrl": "https://github.com/Silverpine-Modding/Silverpine-Saelac-SaltyRacialTraits/releases/tag/v1.3.1",
+      "publishedAt": "2026-12-15T18:11:05Z",
+      "version": "1.3.1",
       "components": [
         {
           "id": "salt.silverpine.racialtraits",
           "name": "Salty Racial Traits",
-          "version": "1.3.0",
+          "version": "1.3.1",
           "assembly": "SaltyRacialTraits",
           "kind": "plugin",
           "dependencies": [
@@ -2008,15 +2014,15 @@
       "notes": null,
       "replacementRepository": null,
       "replacementMinimumVersion": null,
-      "releaseTag": "v1.3.5",
-      "releaseUrl": "https://github.com/Silverpine-Modding/Silverpine-Saelac-SilverpineGuardSystem/releases/tag/v1.3.5",
-      "publishedAt": "2026-10-12T11:09:49Z",
-      "version": "1.3.5",
+      "releaseTag": "v1.3.6",
+      "releaseUrl": "https://github.com/Silverpine-Modding/Silverpine-Saelac-SilverpineGuardSystem/releases/tag/v1.3.6",
+      "publishedAt": "2026-12-15T18:11:13Z",
+      "version": "1.3.6",
       "components": [
         {
           "id": "renegadex.silverpine.guardsystem",
           "name": "Silverpine Guard System",
-          "version": "1.3.5",
+          "version": "1.3.6",
           "assembly": "SilverpineGuardSystem",
           "kind": "plugin",
           "dependencies": [
@@ -2039,15 +2045,15 @@
       "notes": null,
       "replacementRepository": null,
       "replacementMinimumVersion": null,
-      "releaseTag": "v0.3.0",
-      "releaseUrl": "https://github.com/Silverpine-Modding/Silverpine-Saelac-SilverpineSkills/releases/tag/v0.3.0",
-      "publishedAt": "2026-11-22T01:34:08Z",
-      "version": "0.3.0",
+      "releaseTag": "v0.3.1",
+      "releaseUrl": "https://github.com/Silverpine-Modding/Silverpine-Saelac-SilverpineSkills/releases/tag/v0.3.1",
+      "publishedAt": "2026-12-15T18:11:16Z",
+      "version": "0.3.1",
       "components": [
         {
           "id": "silverpine.skills",
           "name": "Silverpine Skills",
-          "version": "0.3.0",
+          "version": "0.3.1",
           "assembly": "SilverpineSkills",
           "kind": "plugin",
           "dependencies": [
@@ -2121,15 +2127,15 @@
       "notes": null,
       "replacementRepository": null,
       "replacementMinimumVersion": null,
-      "releaseTag": "v1.0.1",
-      "releaseUrl": "https://github.com/Silverpine-Modding/Silverpine-Saelac-SlimeNerf/releases/tag/v1.0.1",
-      "publishedAt": "2026-12-13T03:33:08Z",
-      "version": "1.0.1",
+      "releaseTag": "v1.0.2",
+      "releaseUrl": "https://github.com/Silverpine-Modding/Silverpine-Saelac-SlimeNerf/releases/tag/v1.0.2",
+      "publishedAt": "2026-12-15T18:11:17Z",
+      "version": "1.0.2",
       "components": [
         {
           "id": "silverpine.slimenerf",
           "name": "SlimeNerf",
-          "version": "1.0.1",
+          "version": "1.0.2",
           "assembly": "SlimeNerf",
           "kind": "plugin",
           "dependencies": []
@@ -2146,15 +2152,15 @@
       "notes": null,
       "replacementRepository": null,
       "replacementMinimumVersion": null,
-      "releaseTag": "v1.0.1",
-      "releaseUrl": "https://github.com/Silverpine-Modding/Silverpine-Saelac-StartingInventory/releases/tag/v1.0.1",
-      "publishedAt": "2026-10-12T03:01:48Z",
-      "version": "1.0.1",
+      "releaseTag": "v1.0.2",
+      "releaseUrl": "https://github.com/Silverpine-Modding/Silverpine-Saelac-StartingInventory/releases/tag/v1.0.2",
+      "publishedAt": "2026-12-15T18:11:24Z",
+      "version": "1.0.2",
       "components": [
         {
           "id": "Saelac.Silverpine.StartingInventory",
           "name": "Starting Inventory",
-          "version": "1.0.1",
+          "version": "1.0.2",
           "assembly": "StartingInventory",
           "kind": "plugin",
           "dependencies": [
@@ -2182,15 +2188,15 @@
       "notes": null,
       "replacementRepository": null,
       "replacementMinimumVersion": null,
-      "releaseTag": "v1.2.40",
-      "releaseUrl": "https://github.com/Silverpine-Modding/Silverpine-Saelac-StructureHandler/releases/tag/v1.2.40",
-      "publishedAt": "2026-11-28T00:44:32Z",
-      "version": "1.2.40",
+      "releaseTag": "v1.2.45",
+      "releaseUrl": "https://github.com/Silverpine-Modding/Silverpine-Saelac-StructureHandler/releases/tag/v1.2.45",
+      "publishedAt": "2026-12-15T18:11:29Z",
+      "version": "1.2.45",
       "components": [
         {
           "id": "renegadex.silverpine.customstructures",
           "name": "Structure Handler",
-          "version": "1.2.40",
+          "version": "1.2.45",
           "assembly": "StructureHandler",
           "kind": "plugin",
           "dependencies": [
@@ -2213,15 +2219,15 @@
       "notes": null,
       "replacementRepository": null,
       "replacementMinimumVersion": null,
-      "releaseTag": "v1.1.8",
-      "releaseUrl": "https://github.com/Silverpine-Modding/Silverpine-Saelac-TerrainConstruction/releases/tag/v1.1.8",
-      "publishedAt": "2026-11-15T11:36:34Z",
-      "version": "1.1.8",
+      "releaseTag": "v1.1.9",
+      "releaseUrl": "https://github.com/Silverpine-Modding/Silverpine-Saelac-TerrainConstruction/releases/tag/v1.1.9",
+      "publishedAt": "2026-12-15T18:11:27Z",
+      "version": "1.1.9",
       "components": [
         {
           "id": "renegadex.silverpine.terrainconstruction",
           "name": "Terrain Construction",
-          "version": "1.1.8",
+          "version": "1.1.9",
           "assembly": "TerrainConstruction",
           "kind": "plugin",
           "dependencies": [
@@ -2280,15 +2286,15 @@
       "notes": null,
       "replacementRepository": null,
       "replacementMinimumVersion": null,
-      "releaseTag": "v1.0.3",
-      "releaseUrl": "https://github.com/Silverpine-Modding/Silverpine-Saelac-ToggleFollower/releases/tag/v1.0.3",
-      "publishedAt": "2026-09-06T20:27:59Z",
-      "version": "1.0.3",
+      "releaseTag": "v1.0.4",
+      "releaseUrl": "https://github.com/Silverpine-Modding/Silverpine-Saelac-ToggleFollower/releases/tag/v1.0.4",
+      "publishedAt": "2026-12-15T18:11:29Z",
+      "version": "1.0.4",
       "components": [
         {
           "id": "salt.silverpine.togglefollower",
           "name": "Toggle Follower",
-          "version": "1.0.3",
+          "version": "1.0.4",
           "assembly": "ToggleFollower",
           "kind": "plugin",
           "dependencies": []
@@ -2305,15 +2311,15 @@
       "notes": null,
       "replacementRepository": null,
       "replacementMinimumVersion": null,
-      "releaseTag": "v1.4.3",
-      "releaseUrl": "https://github.com/Silverpine-Modding/Silverpine-Saelac-VendorInventoryManager/releases/tag/v1.4.3",
-      "publishedAt": "2026-11-14T14:27:26Z",
-      "version": "1.4.3",
+      "releaseTag": "v1.4.4",
+      "releaseUrl": "https://github.com/Silverpine-Modding/Silverpine-Saelac-VendorInventoryManager/releases/tag/v1.4.4",
+      "publishedAt": "2026-12-15T18:11:35Z",
+      "version": "1.4.4",
       "components": [
         {
           "id": "renegadex.silverpine.vendorinventorymanager",
           "name": "Vendor Inventory Manager",
-          "version": "1.4.3",
+          "version": "1.4.4",
           "assembly": "VendorInventoryManager",
           "kind": "plugin",
           "dependencies": [
@@ -2341,15 +2347,15 @@
       "notes": null,
       "replacementRepository": null,
       "replacementMinimumVersion": null,
-      "releaseTag": "v1.1.0",
-      "releaseUrl": "https://github.com/Silverpine-Modding/Silverpine-Saelac-WoodlandPassage/releases/tag/v1.1.0",
-      "publishedAt": "2026-12-13T03:30:49Z",
-      "version": "1.1.0",
+      "releaseTag": "v1.1.1",
+      "releaseUrl": "https://github.com/Silverpine-Modding/Silverpine-Saelac-WoodlandPassage/releases/tag/v1.1.1",
+      "publishedAt": "2026-12-15T18:11:38Z",
+      "version": "1.1.1",
       "components": [
         {
           "id": "silverpine.woodlandpassage",
           "name": "Woodland Passage",
-          "version": "1.1.0",
+          "version": "1.1.1",
           "assembly": "WoodlandPassage",
           "kind": "plugin",
           "dependencies": [

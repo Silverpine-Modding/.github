@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-23T02:49:53.0659447\u002B00:00",
+  "generatedAt": "2026-12-25T13:46:18.4016544\u002B00:00",
   "mods": [
     {
       "repository": "Silverpine-Modding/Silverpine-Saelac-AcaciaCustomContentPatcher",
@@ -612,15 +612,15 @@
       "notes": null,
       "replacementRepository": null,
       "replacementMinimumVersion": null,
-      "releaseTag": "v1.4.5",
-      "releaseUrl": "https://github.com/Silverpine-Modding/Silverpine-Saelac-CustomEnemyLoader/releases/tag/v1.4.5",
-      "publishedAt": "2026-12-15T18:09:53Z",
-      "version": "1.4.5",
+      "releaseTag": "v1.4.6",
+      "releaseUrl": "https://github.com/Silverpine-Modding/Silverpine-Saelac-CustomEnemyLoader/releases/tag/v1.4.6",
+      "publishedAt": "2026-12-25T13:44:20Z",
+      "version": "1.4.6",
       "components": [
         {
           "id": "renegadex.silverpine.customenemyloader",
           "name": "Custom Enemy Loader",
-          "version": "1.4.5",
+          "version": "1.4.6",
           "assembly": "CustomEnemyLoader",
           "kind": "plugin",
           "dependencies": [

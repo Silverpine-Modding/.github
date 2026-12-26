@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-26T14:41:38.3519835\u002B00:00",
+  "generatedAt": "2026-12-26T22:35:07.9192722\u002B00:00",
   "mods": [
     {
       "repository": "Silverpine-Modding/Silverpine-Saelac-AcaciaCustomContentPatcher",
@@ -388,6 +388,37 @@
           "assembly": "CharacterTextLimits",
           "kind": "plugin",
           "dependencies": []
+        }
+      ]
+    },
+    {
+      "repository": "Silverpine-Modding/Silverpine-Saelac-CombineItems",
+      "name": "Combine Items",
+      "description": "Combine inventory items into a new item with Silverpine\u2019s NPC generation system. Preview the result from the player Actions menu or radial wheel before spending ingredients.",
+      "repositoryUrl": "https://github.com/Silverpine-Modding/Silverpine-Saelac-CombineItems",
+      "status": "active",
+      "kind": "mod",
+      "notes": null,
+      "replacementRepository": null,
+      "replacementMinimumVersion": null,
+      "releaseTag": "v1.0.0",
+      "releaseUrl": "https://github.com/Silverpine-Modding/Silverpine-Saelac-CombineItems/releases/tag/v1.0.0",
+      "publishedAt": "2026-12-26T22:33:56Z",
+      "version": "1.0.0",
+      "components": [
+        {
+          "id": "silverpine.combineitems",
+          "name": "Combine Items",
+          "version": "1.0.0",
+          "assembly": "CombineItems",
+          "kind": "plugin",
+          "dependencies": [
+            {
+              "id": "Saelac.Silverpine.ModdingTools",
+              "minimumVersion": "1.15.1",
+              "optional": false
+            }
+          ]
         }
       ]
     },

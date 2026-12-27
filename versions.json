@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-27T03:44:37.7254457\u002B00:00",
+  "generatedAt": "2026-12-27T03:47:55.6495849\u002B00:00",
   "mods": [
     {
       "repository": "Silverpine-Modding/Silverpine-Saelac-AcaciaCustomContentPatcher",
@@ -740,15 +740,15 @@
       "notes": null,
       "replacementRepository": null,
       "replacementMinimumVersion": null,
-      "releaseTag": "v3.0.10",
-      "releaseUrl": "https://github.com/Silverpine-Modding/Silverpine-Saelac-CustomItemLoader/releases/tag/v3.0.10",
-      "publishedAt": "2026-12-15T18:10:04Z",
-      "version": "3.0.10",
+      "releaseTag": "v3.0.11",
+      "releaseUrl": "https://github.com/Silverpine-Modding/Silverpine-Saelac-CustomItemLoader/releases/tag/v3.0.11",
+      "publishedAt": "2026-12-27T03:45:55Z",
+      "version": "3.0.11",
       "components": [
         {
           "id": "renegadex.silverpine.customitemloader",
           "name": "Custom Item Loader",
-          "version": "3.0.10",
+          "version": "3.0.11",
           "assembly": "CustomItemLoader",
           "kind": "plugin",
           "dependencies": [
@@ -2151,6 +2151,37 @@
             {
               "id": "Saelac.Silverpine.ModdingTools",
               "minimumVersion": "1.15.0",
+              "optional": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "repository": "Silverpine-Modding/Silverpine-Saelac-ShowItem",
+      "name": "Show Item",
+      "description": "Show NPCs items in Silverpine conversations while keeping them in your inventory. Includes custom descriptions, enchantments, condition and letter text.",
+      "repositoryUrl": "https://github.com/Silverpine-Modding/Silverpine-Saelac-ShowItem",
+      "status": "active",
+      "kind": "mod",
+      "notes": null,
+      "replacementRepository": null,
+      "replacementMinimumVersion": null,
+      "releaseTag": "v1.0.0",
+      "releaseUrl": "https://github.com/Silverpine-Modding/Silverpine-Saelac-ShowItem/releases/tag/v1.0.0",
+      "publishedAt": "2026-12-27T03:45:23Z",
+      "version": "1.0.0",
+      "components": [
+        {
+          "id": "silverpine.showitem",
+          "name": "Show Item",
+          "version": "1.0.0",
+          "assembly": "ShowItem",
+          "kind": "plugin",
+          "dependencies": [
+            {
+              "id": "Saelac.Silverpine.ModdingTools",
+              "minimumVersion": "1.9.1",
               "optional": false
             }
           ]
